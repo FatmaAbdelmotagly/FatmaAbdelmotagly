@@ -123,7 +123,7 @@ A fun 3D game project showcasing creative problem-solving and software developme
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
-*"First, solve the problem. Then, write the code." — John Johnson*
+*"Talk is cheap. Show me the code." — Linus Torvalds*
 
 **Open to backend / full-stack internship opportunities — let's build something great.**
 
