@@ -127,28 +127,6 @@ A fun 3D game project showcasing creative problem-solving and software developme
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<a href="https://github.com/FatmaAbdelmotagly">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FatmaAbdelmotagly&theme=github_dark" width="100%"/>
-</a>
-
-<a href="https://github.com/FatmaAbdelmotagly">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FatmaAbdelmotagly&theme=github_dark" width="49%"/>
-</a>
-<a href="https://github.com/FatmaAbdelmotagly">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FatmaAbdelmotagly&theme=github_dark" width="49%"/>
-</a>
-
-<br/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=FatmaAbdelmotagly&theme=dark&hide_border=true&ring=0F6E56&fire=1D9E75&currStreakLabel=1D9E75&sideLabels=888&dates=888&stroke=0F6E56&background=0d1117)](https://github.com/FatmaAbdelmotagly)
-
-</div>
-
----
 
 <div align="center">
 
