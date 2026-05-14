@@ -117,15 +117,6 @@ A fun 3D game project showcasing creative problem-solving and software developme
 
 ---
 
-## 🤝 Soft Skills
-
-<div align="center">
-
-`Communication` &nbsp; `Time Management` &nbsp; `Problem Solving` &nbsp; `Willingness to Learn`
-
-</div>
-
----
 
 
 <div align="center">
